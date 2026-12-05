@@ -1,0 +1,97 @@
+{
+  "pairs": [
+    {
+      "id": "pair_0",
+      "title": "Breakroom Counter",
+      "nyu_val_idx": 0,
+      "depth_vmin": 2.06,
+      "depth_vmax": 3.53,
+      "zero_shot": {
+        "mIoU": 24.94,
+        "rmse": 1.208,
+        "delta_1": 0.7,
+        "normal_mean": 14.55
+      },
+      "adapted": {
+        "mIoU": 52.59,
+        "rmse": 0.297,
+        "delta_1": 99.92,
+        "normal_mean": 9.62
+      },
+      "p3_scene_radius": 1.76,
+      "p3_cam_origin": [
+        -0.0001,
+        0.0001,
+        3.266
+      ],
+      "p100_scene_radius": 1.688,
+      "p100_cam_origin": [
+        -0.0001,
+        -0.0001,
+        3.1901
+      ]
+    },
+    {
+      "id": "pair_1",
+      "title": "Classroom & Desks",
+      "nyu_val_idx": 120,
+      "depth_vmin": 1.34,
+      "depth_vmax": 8.05,
+      "zero_shot": {
+        "mIoU": 20.04,
+        "rmse": 2.016,
+        "delta_1": 2.21,
+        "normal_mean": 21.62
+      },
+      "adapted": {
+        "mIoU": 44.02,
+        "rmse": 0.411,
+        "delta_1": 99.13,
+        "normal_mean": 17.33
+      },
+      "p3_scene_radius": 4.372,
+      "p3_cam_origin": [
+        -0.0001,
+        0.0002,
+        4.0992
+      ],
+      "p100_scene_radius": 3.847,
+      "p100_cam_origin": [
+        -0.0001,
+        -0.0001,
+        3.945
+      ]
+    },
+    {
+      "id": "pair_2",
+      "title": "Store Aisle & Racks",
+      "nyu_val_idx": 45,
+      "depth_vmin": 0.84,
+      "depth_vmax": 9.34,
+      "zero_shot": {
+        "mIoU": 18.48,
+        "rmse": 1.416,
+        "delta_1": 63.2,
+        "normal_mean": 33.86
+      },
+      "adapted": {
+        "mIoU": 43.7,
+        "rmse": 0.668,
+        "delta_1": 89.41,
+        "normal_mean": 23.16
+      },
+      "p3_scene_radius": 6.176,
+      "p3_cam_origin": [
+        -0.0002,
+        -0.0,
+        3.2111
+      ],
+      "p100_scene_radius": 6.077,
+      "p100_cam_origin": [
+        -0.0001,
+        -0.0001,
+        3.1237
+      ]
+    }
+  ]
+}

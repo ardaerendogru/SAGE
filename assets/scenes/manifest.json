@@ -1,0 +1,72 @@
+{
+  "scenes": [
+    {
+      "id": "nyu_kitchen",
+      "title": "Indoor Breakroom",
+      "subtitle": "NYUv2 val #0 \u00b7 NYUv2 LoRA weights \u00b7 metric indoor geometry & fine objects",
+      "model_tag": "NYUv2 LoRA",
+      "default_preset": "Kitchen & Manipulation",
+      "logit_scale": 40.3369,
+      "cam_origin": [
+        -0.0001,
+        -0.0001,
+        3.1901
+      ],
+      "scene_radius": 1.688,
+      "depth_min": 1.44,
+      "depth_max": 3.85,
+      "parity_pct": 99.1
+    },
+    {
+      "id": "nyu_living",
+      "title": "Campus Store",
+      "subtitle": "NYUv2 val #48 \u00b7 NYUv2 LoRA weights \u00b7 multi-object layout & furniture",
+      "model_tag": "NYUv2 LoRA",
+      "default_preset": "Indoor 13-Class",
+      "logit_scale": 40.3369,
+      "cam_origin": [
+        0.0,
+        -0.0002,
+        4.2397
+      ],
+      "scene_radius": 5.562,
+      "depth_min": 1.33,
+      "depth_max": 9.05,
+      "parity_pct": 99.05
+    },
+    {
+      "id": "diode_indoor",
+      "title": "Lecture Auditorium",
+      "subtitle": "DIODE Indoor val #0 \u00b7 Zero-shot Hypersim \u00b7 ray-traced normal sharpness",
+      "model_tag": "Zero-Shot Hypersim",
+      "default_preset": "Robot Navigation",
+      "logit_scale": 43.7852,
+      "cam_origin": [
+        -0.0,
+        0.0,
+        5.8643
+      ],
+      "scene_radius": 4.188,
+      "depth_min": 1.75,
+      "depth_max": 7.71,
+      "parity_pct": 99.34
+    },
+    {
+      "id": "diode_outdoor",
+      "title": "Daytime Exterior",
+      "subtitle": "DIODE Outdoor val #371 \u00b7 Zero-shot Hypersim \u00b7 open-vocab & 50m scene depth",
+      "model_tag": "Zero-Shot Hypersim",
+      "default_preset": "Outdoor Scene",
+      "logit_scale": 43.7852,
+      "cam_origin": [
+        0.0,
+        -0.0002,
+        3.4886
+      ],
+      "scene_radius": 8.774,
+      "depth_min": 1.3,
+      "depth_max": 14.91,
+      "parity_pct": 92.21
+    }
+  ]
+}

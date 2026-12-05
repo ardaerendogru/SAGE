@@ -3,47 +3,853 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#f6f7f2" />
-    <title>SAGE — Project page coming soon</title>
-    <meta name="description" content="SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding. Project page and research resources coming soon." />
-    <meta property="og:title" content="SAGE: Semantic-Geometric Scene Understanding" />
-    <meta property="og:description" content="A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding. Project page and research resources coming soon." />
+    <meta name="theme-color" content="#f6f3ec" />
+    <title>SAGE — Few-Shot Adaptive Semantic-Geometric Scene Understanding | IEEE RA-L 2026</title>
+    <meta
+      name="description"
+      content="SAGE: Joint open-vocabulary semantic segmentation, metric depth, and surface normals from a single ViT forward pass, adapting from as few as 24 annotated images via LoRA. Accepted to IEEE RA-L 2026."
+    />
+    <meta property="og:site_name" content="SAGE · IEEE RA-L 2026" />
+    <meta property="og:title" content="SAGE — Few-Shot Adaptive Semantic-Geometric Scene Understanding" />
+    <meta
+      property="og:description"
+      content="Open-vocabulary semantic segmentation, metric depth, and surface normals in one ViT forward pass — adapting with 24 annotated frames via LoRA."
+    />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ardaerendogru.github.io/SAGE/" />
+    <meta property="og:image" content="https://ardaerendogru.github.io/SAGE/assets/figures/sage_banner-light.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SAGE — Few-Shot Adaptive Semantic-Geometric Scene Understanding" />
+    <meta name="twitter:image" content="https://ardaerendogru.github.io/SAGE/assets/figures/sage_banner-light.png" />
     <link rel="canonical" href="https://ardaerendogru.github.io/SAGE/" />
-    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23273822'/%3E%3Cstop offset='50%25' stop-color='%23273822'/%3E%3Cstop offset='50%25' stop-color='%2353463d'/%3E%3Cstop offset='100%25' stop-color='%2353463d'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='7' fill='url(%23g)'/%3E%3C/svg%3E"
+    />
+
+    <script>
+      (function () {
+        var ua = (typeof navigator !== "undefined" && navigator.userAgent) || "";
+        var isCrawler = /(Googlebot|bingbot|DuckDuckBot|Baiduspider|YandexBot|Applebot|facebookexternalhit|LinkedInBot|Twitterbot|Slackbot|Discordbot)/i.test(ua);
+        window.__IS_CRAWLER__ = isCrawler;
+        if (!isCrawler) {
+          document.documentElement.classList.add("has-js");
+        }
+        try {
+          var q = new URLSearchParams(location.search).get("theme");
+          var saved =
+            q === "dark" || q === "light"
+              ? q
+              : localStorage.getItem("ae-theme") || localStorage.getItem("sage_site_theme");
+          if (saved === "dark" || saved === "light") {
+            document.documentElement.setAttribute("data-theme", saved);
+          } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
+    />
+    <link rel="stylesheet" href="styles.css?v=20261205j" />
   </head>
   <body>
-    <div class="page">
-      <header class="masthead">
-        <a class="wordmark" href="./" aria-label="SAGE home">SAGE<span aria-hidden="true">.</span></a>
-        <span class="masthead-note">Research project</span>
-      </header>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-      <main id="main">
-        <div class="status"><span aria-hidden="true"></span>Project page coming soon</div>
-        <p class="project-name" aria-hidden="true">SAGE</p>
-        <h1>A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding</h1>
+    <!-- 35mm Silver-Halide Analog Film Grain -->
+    <div class="film-grain" aria-hidden="true"></div>
 
-        <p class="authors">
-          <span><a href="https://github.com/ardaerendogru">Arda Eren Dogru</a><sup>*,2</sup></span><span class="separator" aria-hidden="true">·</span>
-          <span><a href="https://gabrysse.github.io/">Gabriele Rosi</a><sup>*,1,2</sup></span><span class="separator" aria-hidden="true">·</span>
-          <span><a href="https://fcdl94.github.io/">Fabio Cermelli</a><sup>2</sup></span><span class="separator" aria-hidden="true">·</span>
-          <span><a href="https://cmas1.github.io/">Carlo Masone</a><sup>1,2</sup></span>
-        </p>
-        <p class="affiliations"><span><sup>1</sup> Politecnico di Torino</span><span><sup>2</sup> FocoosAI</span></p>
-        <p class="author-note">* Equal contribution</p>
-
-        <div class="project-note">
-          <p>Semantic segmentation, metric depth, and surface normals from a single RGB image, with adaptation from a handful of annotated images.</p>
-          <p>The full project page and research resources will be available here soon.</p>
-        </div>
-      </main>
-
-      <footer>
-        <span>SAGE · Semantic-Geometric Scene Understanding</span>
-        <a href="mailto:gabriele.rosi@polito.it">Contact the authors <span aria-hidden="true">↗</span></a>
-      </footer>
+    <!-- Calibrated Sensor Corner Brackets -->
+    <div class="hud-frame" aria-hidden="true">
+      <span class="hud-corner tl"></span>
+      <span class="hud-corner tr"></span>
+      <span class="hud-corner bl"></span>
+      <span class="hud-corner br"></span>
     </div>
+
+    <!-- Minimal Floating Glass Navigation Pill -->
+    <header class="site-header">
+      <div class="nav-bar">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#top">Overview</a>
+          <a href="#method">Method</a>
+          <a href="#adaptation">Adaptation</a>
+          <a href="#benchmarks">Results</a>
+          <a href="#quickstart">Code</a>
+        </nav>
+
+        <span class="nav-divider" aria-hidden="true"></span>
+
+        <button
+          type="button"
+          class="nav-icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Switch light / dark theme"
+        >
+          <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5"></circle>
+            <path
+              d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"
+            ></path>
+          </svg>
+          <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.4 14.6A8.5 8.5 0 0 1 9.4 3.6a8.5 8.5 0 1 0 11 11z"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ===================================================================
+           00 // HERO — Editorial Header + FPS-vs-mIoU Chart + 4-Modality Teaser
+           =================================================================== -->
+      <section class="shell hero" id="top">
+        <div class="hero-top-grid">
+          <div class="hero-editorial">
+            <div class="pub-meta hero-stagger d1">
+              <span class="venue-pill">IEEE RA-L 2026 &middot; Accepted</span>
+              <a class="venue-pill mocha venue-jump" href="#bibtex">
+                <span>ICRA 2027 &middot; Seoul</span>
+                <span class="arrow-diag" aria-hidden="true">&#8600;</span>
+              </a>
+            </div>
+
+            <div class="hero-head-row hero-stagger d1">
+              <div>
+                <h1>
+                  <span class="line-mask"><span class="line-rise">SAGE</span></span>
+                </h1>
+                <p class="hero-statement">
+                  Few-Shot Adaptive <span class="earth-grad">Semantic-Geometric</span> Scene Understanding
+                </p>
+              </div>
+            </div>
+
+            <div class="author-row hero-stagger d2">
+              <div class="authors">
+                <span>
+                  <a href="https://ardaerendogru.com/" target="_blank" rel="noopener noreferrer">Arda Eren Do&#287;ru</a><sup>*,2</sup>
+                </span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>
+                  <a href="https://gabrysse.github.io/" target="_blank" rel="noopener noreferrer">Gabriele Rosi</a><sup>*,1,2</sup>
+                </span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>
+                  <a href="https://fcdl94.github.io/" target="_blank" rel="noopener noreferrer">Fabio Cermelli</a><sup>2</sup>
+                </span>
+                <span class="sep" aria-hidden="true">&middot;</span>
+                <span>
+                  <a href="https://cmas1.github.io/" target="_blank" rel="noopener noreferrer">Carlo Masone</a><sup>1,2</sup>
+                </span>
+              </div>
+              <div class="affiliations">
+                <span><sup>1</sup> Politecnico di Torino</span>
+                <span><sup>2</sup> Focoos AI</span>
+                <span>* Equal contribution</span>
+              </div>
+            </div>
+
+            <div class="hero-actions hero-stagger d2">
+              <a
+                class="btn-chip hero-link-btn is-arxiv"
+                data-magnetic
+                href="https://arxiv.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="btn-logo" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M4.6 4.1 10.8 11l-6.2 6.9 2.2 2 5.2-5.8 5.2 5.8 2.2-2L13.2 11l6.2-6.9-2.2-2L12 7.9 6.8 2.1z"
+                    fill="currentColor"
+                    opacity="0.34"
+                  />
+                  <path d="M6.8 2.1 19.4 17.9l-2.2 2L4.6 4.1z" fill="#b31b1b" />
+                  <path d="M17.2 2.1 4.6 17.9l2.2 2L19.4 4.1z" fill="currentColor" />
+                </svg>
+                <span>arXiv</span>
+                <span class="arrow-diag" aria-hidden="true">&#8599;</span>
+              </a>
+
+              <a
+                class="btn-chip hero-link-btn is-github"
+                data-magnetic
+                href="https://github.com/ardaerendogru/SAGE"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="btn-logo" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05A9.35 9.35 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.06 10.06 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"
+                  />
+                </svg>
+                <span>Code</span>
+                <span class="arrow-diag" aria-hidden="true">&#8599;</span>
+              </a>
+
+              <a
+                class="btn-chip hero-link-btn is-hf"
+                data-magnetic
+                href="https://huggingface.co/aedlearndl/sage-vitl-hypersim"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="btn-logo" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="11.5" r="8.2" fill="#f5b82e" />
+                  <circle cx="9.2" cy="10.2" r="1.25" fill="#1b1c1a" />
+                  <circle cx="14.8" cy="10.2" r="1.25" fill="#1b1c1a" />
+                  <path
+                    d="M8.6 13.6c.9 1.4 2.1 2.1 3.4 2.1s2.5-.7 3.4-2.1"
+                    fill="none"
+                    stroke="#1b1c1a"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M5.2 14.4c-1 .4-1.5 1.5-1.1 2.6.4 1.1 1.6 1.7 2.8 1.4l1.3-.3M18.8 14.4c1 .4 1.5 1.5 1.1 2.6-.4 1.1-1.6 1.7-2.8 1.4l-1.3-.3"
+                    fill="none"
+                    stroke="#f5b82e"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                <span>Hugging Face</span>
+                <span class="arrow-diag" aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+
+            <div class="hero-prose hero-stagger d3">
+              <p>
+                One shared Vision Transformer replaces three separate task backbones to jointly predict <strong>open-vocabulary CLIP segmentation</strong>, <strong>metric depth</strong>, and <strong>unit surface normals</strong> in a single forward pass—adapting to new cameras from as few as <strong>24 annotated frames</strong> via rank-32 LoRA.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Accuracy-Throughput Frontier Chart -->
+          <figure class="panel svg-figure-box hero-chart-card hero-stagger d2" data-accent="moss" data-spotlight>
+            <p class="fig-headline">
+              <strong>24 annotated frames (3%) beats 100%-data MTSAM (66.5 vs. 66.0 mIoU)</strong> while running at <strong>35.0 FPS</strong> on RTX&nbsp;3090 (14&times; faster than MTSAM).
+            </p>
+            <img
+              class="fig-light"
+              src="assets/figures/sage_scaling_pareto.light.svg?v=20261205e"
+              alt="NYUv2 mIoU vs RTX 3090 throughput frontier comparing SAGE, SwinMTL, and MTSAM (light)"
+            />
+            <img
+              class="fig-dark"
+              src="assets/figures/sage_scaling_pareto.dark.svg?v=20261205e"
+              alt="NYUv2 mIoU vs RTX 3090 throughput frontier comparing SAGE, SwinMTL, and MTSAM (dark)"
+            />
+          </figure>
+        </div>
+
+        <!-- Single-Purpose Hero Teaser: 1 RGB Frame -> 3 Synchronized Outputs -->
+        <figure class="panel teaser-card is-active-card hero-stagger d3" data-accent="moss" data-spotlight>
+          <div class="teaser-strip">
+            <div class="teaser-frame">
+              <img src="assets/scenes/nyu_kitchen/rgb.webp" alt="Input RGB frame" />
+              <span class="teaser-label">Input RGB</span>
+            </div>
+            <div class="teaser-frame">
+              <img src="assets/scenes/nyu_kitchen/seg.webp" alt="SAGE open-vocabulary semantic segmentation" />
+              <span class="teaser-label accent">Open-Vocab Semantics</span>
+            </div>
+            <div class="teaser-frame">
+              <img src="assets/scenes/nyu_kitchen/depth.webp" alt="SAGE metric depth estimation" />
+              <span class="teaser-label accent">Metric Depth (m)</span>
+            </div>
+            <div class="teaser-frame">
+              <img src="assets/scenes/nyu_kitchen/normals.webp" alt="SAGE unit surface normals" />
+              <span class="teaser-label accent">Unit Surface Normals</span>
+            </div>
+          </div>
+          <figcaption class="teaser-caption">
+            <strong>One RGB image, one ViT-L forward pass (28.5 ms on RTX 3090):</strong> SAGE decodes promptable semantics, calibrated metric depth, and sharp planar surface normals simultaneously.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- ===================================================================
+           01 // METHOD — Abstract + Architecture Storyteller
+           =================================================================== -->
+      <section class="shell sec-block reveal" id="method">
+        <div class="sec-grid">
+          <div class="sec-rail">
+            <span class="sec-index-row" data-scramble>01 // METHOD</span>
+            <h2 class="section-title">Encoder-only query fusion</h2>
+            <p class="section-sub">
+              Shared queries fuse semantic and geometric cues directly inside DINOv2 ViT-L self-attention—no separate pixel decoders required.
+            </p>
+          </div>
+
+          <div class="sec-body">
+            <article class="panel card-pad" data-accent="moss" data-spotlight>
+              <span class="card-tag">ABSTRACT</span>
+              <h3>Multi-task robotic perception that adapts from 24 frames</h3>
+              <p>
+                Autonomous robots require real-time, multi-task scene understanding from raw sensor data, yet existing models demand large annotated datasets and full retraining whenever the deployment environment changes. We introduce a few-shot multi-task scene understanding setting in which a single model is adapted to a new environment from a handful of annotated images, and propose <strong>SAGE</strong>.
+              </p>
+              <p>
+                SAGE jointly predicts semantic segmentation, metric depth, and surface normals from a single RGB image through a shared query-based architecture with task-specific decoding heads and open-vocabulary CLIP classification. Pre-trained on Hypersim and parameter-efficiently adapted via rank-32 LoRA, SAGE adapts across NYU Depth v2, Cityscapes, DIODE, KITTI, and VKITTI2 with as few as 24 images.
+              </p>
+            </article>
+
+            <figure class="panel svg-figure-box is-active-card" data-accent="moss" data-spotlight>
+              <p class="fig-headline">
+                <strong>200 shared queries replace three heavy decoders</strong>—attending across ViT patch tokens to decode CLIP masks, metric depth, and surface normals from one backbone.
+              </p>
+              <img
+                class="fig-light"
+                src="assets/figures/sage_architecture.light.svg?v=20261205c"
+                alt="SAGE encoder-only query fusion architecture diagram (light)"
+              />
+              <img
+                class="fig-dark"
+                src="assets/figures/sage_architecture.dark.svg?v=20261205c"
+                alt="SAGE encoder-only query fusion architecture diagram (dark)"
+              />
+              <div class="arch-pillars-inline">
+                <div><strong>01 &middot; L2 Query Fusion</strong>200 shared queries attend across ViT patch tokens inside late transformer blocks.</div>
+                <div><strong>02 &middot; Tri-Modal Heads</strong>Frozen CLIP text prototypes + query-conditioned metric depth &amp; unit normal heads.</div>
+                <div><strong>03 &middot; Rank-32 LoRA</strong>Updates 48.3M / 340M params (~14%), preventing overfitting in 24-shot transfer.</div>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           02 // ADAPTATION — GT vs. Model Prediction + 3D View + Fullscreen
+           =================================================================== -->
+      <section class="shell sec-block reveal" id="adaptation">
+        <div class="sec-grid">
+          <div class="sec-rail">
+            <span class="sec-index-row mocha" data-scramble>02 // ADAPTATION</span>
+            <h2 class="section-title">Ground truth vs. adapted predictions</h2>
+            <p class="section-sub">
+              Compare Ground Truth directly against adapted SAGE predictions across modalities, or switch to the interactive 3D point cloud in fullscreen.
+            </p>
+          </div>
+
+          <div class="sec-body">
+            <article class="panel instrument-card is-active-card adapt-explorer" id="adaptViewport" data-accent="mocha" data-spotlight>
+              <!-- Top Toolbar: Scene Samples | Modality | 3D View | Fullscreen -->
+              <div class="sage-inspector-bar adapt-top-bar">
+                <div class="vocab-presets" id="adaptPairTabs" aria-label="Validation scenes"></div>
+
+                <div class="sage-bar-controls">
+                  <div class="segmented" id="adaptModGroup" role="group" aria-label="Prediction modality">
+                    <button type="button" class="seg-btn is-active" data-adapt-mod="depth">Depth</button>
+                    <button type="button" class="seg-btn" data-adapt-mod="seg">Semantics</button>
+                    <button type="button" class="seg-btn" data-adapt-mod="normals">Normals</button>
+                  </div>
+
+                  <button type="button" class="sim-btn" id="btnToggle3D" aria-pressed="false">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M12 2 3 7v10l9 5 9-5V7l-9-5z" />
+                      <path d="M3 7l9 5 9-5M12 22V12" />
+                    </svg>
+                    <span>3D View</span>
+                  </button>
+
+                  <button type="button" class="pca-btn icon-only-btn" id="btnFullscreen" aria-label="Toggle fullscreen" title="Fullscreen (F)">
+                    <svg class="icon-fs-enter" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3" />
+                    </svg>
+                    <svg class="icon-fs-exit" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M8 3v3a2 2 0 0 1-2 2H3M21 8h-3a2 2 0 0 1-2-2V3M3 16h3a2 2 0 0 1 2 2v3M16 21v-3a2 2 0 0 1 2-2h3" />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Central Qualitative Stage: 2D GT vs. Prediction Curtain OR 3D WebGL Point Cloud -->
+              <div class="adapt-stage-shell">
+                <!-- 2D Ground Truth vs. SAGE Prediction Split Curtain (with RGB Base + Prediction Opacity) -->
+                <div class="curtain-stage adapt-curtain-main" id="adaptStage">
+                  <img id="adaptRgbBg" alt="Input RGB frame" draggable="false" />
+                  <img id="adaptLeftImg" alt="Ground truth reference" draggable="false" />
+                  <div class="curtain-overlay" id="adaptOverlay">
+                    <img id="adaptRightImg" alt="SAGE adapted prediction" draggable="false" />
+                  </div>
+                  <div class="curtain-handle" id="adaptHandle">
+                    <div class="curtain-knob">&harr;</div>
+                  </div>
+                  <span class="sage-corner-tag left" id="adaptLeftPill">GROUND TRUTH</span>
+                  <span class="sage-corner-tag right" id="adaptRightPill">SAGE &middot; 100%</span>
+                </div>
+
+                <!-- 3D Interactive Point Cloud View (Toggled by #btnToggle3D) -->
+                <div class="adapt-gl-stage" id="adapt3dStage" hidden>
+                  <canvas id="adaptGlCanvas" width="960" height="720" aria-label="Interactive 3D point cloud"></canvas>
+                  <div class="studio-gl-top">
+                    <div class="segmented" role="group" aria-label="3D shading mode">
+                      <button type="button" class="seg-btn is-active" data-mode-3d="rgb">RGB</button>
+                      <button type="button" class="seg-btn" data-mode-3d="normals">Normals</button>
+                      <button type="button" class="seg-btn" data-mode-3d="depth">Depth</button>
+                    </div>
+                    <div class="studio-3d-btns">
+                      <button type="button" class="pca-btn is-active" id="btnAutoOrbit">Sweep</button>
+                      <button type="button" class="pca-btn" id="btnZoomIn" title="Zoom in" aria-label="Zoom in">+</button>
+                      <button type="button" class="pca-btn" id="btnZoomOut" title="Zoom out" aria-label="Zoom out">&minus;</button>
+                      <button type="button" class="pca-btn" id="btnResetView">Reset</button>
+                    </div>
+                  </div>
+                  <div class="studio-gl-bottom">
+                    <span class="sage-probe-tag static" id="adapt3dHint">19,200 3D PTS &middot; DRAG TO ORBIT &middot; SCROLL TO ZOOM</span>
+                    <label class="sage-yaw-ctl dark-pill">
+                      <span>Splat</span>
+                      <input
+                        type="range"
+                        id="pointSizeSlider"
+                        min="1.6"
+                        max="5.2"
+                        step="0.1"
+                        value="2.9"
+                        aria-label="3D point size"
+                      />
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Control Dock: Trained Data Split (3% vs 100%) + Prediction Opacity -->
+              <div class="adapt-bottom-dock">
+                <div class="dock-group">
+                  <span class="dock-label">NYUv2 Training Data</span>
+                  <div class="segmented" id="adaptPctMenu" role="group" aria-label="Percentage of training data">
+                    <button type="button" class="seg-btn" data-pct="3">3% (24 frames)</button>
+                    <button type="button" class="seg-btn is-active" data-pct="100">100% (795 frames)</button>
+                  </div>
+                </div>
+
+                <label class="sage-yaw-ctl" id="adaptOpacityWrap">
+                  <span>Pred Opacity</span>
+                  <input
+                    type="range"
+                    id="adaptPredOpacity"
+                    min="0"
+                    max="100"
+                    value="100"
+                    aria-label="Prediction overlay opacity over RGB"
+                  />
+                  <span class="opacity-readout" id="adaptOpacityVal">100%</span>
+                </label>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           03 // RESULTS — Story-Driven Benchmark Tables + Ablations
+           =================================================================== -->
+      <section class="shell sec-block reveal" id="benchmarks">
+        <div class="sec-grid" data-tab-group="benchmarks">
+          <div class="sec-rail">
+            <span class="sec-index-row mocha" data-scramble>03 // RESULTS</span>
+            <h2 class="section-title">5-dataset suite &amp; ablations</h2>
+            <p class="section-sub">
+              Every benchmark answers one question across indoor RGB-D, urban driving, laser-scanned geometry, and deployment latency.
+            </p>
+          </div>
+
+          <div class="sec-body">
+            <article class="panel bench-panel is-active-card" data-accent="mocha" data-spotlight>
+              <div class="bench-toolbar" role="tablist" aria-label="Benchmark datasets">
+                <button class="pca-btn is-active" type="button" data-tab-btn="nyu" aria-selected="true">NYU Depth v2</button>
+                <button class="pca-btn" type="button" data-tab-btn="cityscapes" aria-selected="false">Cityscapes</button>
+                <button class="pca-btn" type="button" data-tab-btn="diode" aria-selected="false">DIODE</button>
+                <button class="pca-btn" type="button" data-tab-btn="vkitti" aria-selected="false">VKITTI2</button>
+                <button class="pca-btn" type="button" data-tab-btn="kitti" aria-selected="false">KITTI Official</button>
+                <button class="pca-btn" type="button" data-tab-btn="deploy" aria-selected="false">Speed &amp; VRAM</button>
+                <button class="pca-btn" type="button" data-tab-btn="all" aria-selected="false">Show All</button>
+              </div>
+
+              <!-- NYUv2 -->
+              <div class="tab-panel is-active" data-tab-panel="nyu">
+                <p class="table-takeaway">
+                  <strong>NYU Depth v2 (5-seed):</strong> SAGE reaches <strong>77.23 mIoU / 0.179 m AbsErr</strong> at 100% and <strong>66.53 mIoU</strong> with just 24 frames—outperforming full-data SwinMTL and MTSAM.
+                </p>
+                <div class="table-scroll">
+                  <table class="bench">
+                    <thead>
+                      <tr>
+                        <th>Method</th><th>Data</th><th>mIoU&uarr;</th><th>P.Acc&uarr;</th><th>Abs&darr;</th><th>Rel&darr;</th><th>Mean&darr;</th><th>Med&darr;</th><th>11.25&deg;&uarr;</th><th>22.5&deg;&uarr;</th><th>30&deg;&uarr;</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>Cross-Stitch</td><td>100%</td><td>53.46</td><td>75.49</td><td>0.380</td><td>0.156</td><td>23.01</td><td>16.33</td><td>37.01</td><td>62.42</td><td>73.02</td></tr>
+                      <tr><td>SwinMTL</td><td>100%</td><td>64.23</td><td>82.78</td><td>0.284</td><td>0.113</td><td>18.94</td><td>13.34</td><td>43.35</td><td>71.32</td><td>80.89</td></tr>
+                      <tr><td>MTSAM</td><td>100%</td><td>65.98</td><td>83.42</td><td>0.290</td><td>0.114</td><td>16.34</td><td>11.33</td><td>51.22</td><td>77.20</td><td>85.51</td></tr>
+                      <tr><td>TaskPrompter</td><td>100%</td><td>69.40</td><td>85.46</td><td>0.326</td><td>0.124</td><td>15.73</td><td>8.67</td><td>59.26</td><td>78.66</td><td>84.91</td></tr>
+                      <tr class="group-sep"><td>DINOv2</td><td>100% (795)</td><td>73.57</td><td>88.02</td><td>0.259</td><td>0.106</td><td>15.12</td><td>8.77</td><td>59.17</td><td>79.93</td><td>86.30</td></tr>
+                      <tr><td>DINOv2 + Hypersim</td><td>100% (795)</td><td>73.89</td><td>88.10</td><td>0.240</td><td>0.095</td><td>14.88</td><td>8.47</td><td>60.18</td><td>80.31</td><td>86.51</td></tr>
+                      <tr class="is-ours"><td>SAGE (Ours)</td><td>100% (795)</td><td><strong>77.23</strong></td><td><strong>89.92</strong></td><td><strong>0.179</strong></td><td><strong>0.067</strong></td><td><strong>12.82</strong></td><td><strong>8.44</strong></td><td><strong>65.65</strong></td><td><strong>83.55</strong></td><td><strong>89.02</strong></td></tr>
+                      <tr class="group-sep"><td>TaskPrompter</td><td>10% (80)</td><td>60.38</td><td>79.43</td><td>0.464</td><td>0.189</td><td>20.13</td><td>13.18</td><td>43.71</td><td>69.76</td><td>78.55</td></tr>
+                      <tr><td>DINOv2 + Hypersim</td><td>10% (80)</td><td>66.97</td><td>84.44</td><td>0.330</td><td>0.131</td><td>16.57</td><td>10.15</td><td>54.21</td><td>77.88</td><td>84.81</td></tr>
+                      <tr class="is-ours"><td>SAGE (Ours)</td><td>10% (80)</td><td><strong>71.56</strong></td><td><strong>86.80</strong></td><td><strong>0.213</strong></td><td><strong>0.079</strong></td><td><strong>14.46</strong></td><td><strong>9.63</strong></td><td><strong>61.96</strong></td><td><strong>80.66</strong></td><td><strong>86.60</strong></td></tr>
+                      <tr class="group-sep"><td>TaskPrompter</td><td>3% (24)</td><td>47.50</td><td>72.46</td><td>0.570</td><td>0.231</td><td>23.70</td><td>17.26</td><td>33.75</td><td>60.64</td><td>71.73</td></tr>
+                      <tr><td>DINOv2</td><td>3% (24)</td><td>51.72</td><td>76.76</td><td>0.527</td><td>0.218</td><td>20.62</td><td>14.23</td><td>40.13</td><td>68.78</td><td>78.82</td></tr>
+                      <tr><td>DINOv2 + Hypersim</td><td>3% (24)</td><td>58.63</td><td>80.40</td><td>0.408</td><td>0.161</td><td>17.78</td><td>11.13</td><td>50.47</td><td>75.59</td><td>83.17</td></tr>
+                      <tr class="is-ours"><td>SAGE (Ours)</td><td>3% (24)</td><td><strong>66.53</strong></td><td><strong>83.93</strong></td><td><strong>0.264</strong></td><td><strong>0.097</strong></td><td><strong>15.01</strong></td><td><strong>10.12</strong></td><td><strong>59.58</strong></td><td><strong>79.65</strong></td><td><strong>86.04</strong></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- Cityscapes -->
+              <div class="tab-panel" data-tab-panel="cityscapes">
+                <p class="table-takeaway">
+                  <strong>Cityscapes Driving:</strong> SAGE cuts disparity relative error by more than <strong>2&times;</strong> vs. MultiLoRA/MTSAM while reaching <strong>86.51 mIoU</strong> from just 89 frames (3%).
+                </p>
+                <div class="table-scroll">
+                  <table class="bench">
+                    <thead>
+                      <tr><th>Method</th><th>Training Data</th><th>mIoU &uarr;</th><th>P. Acc &uarr;</th><th>Disp Abs Err &darr;</th><th>Disp Rel Err &darr;</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>SwinMTL</td><td>100%</td><td>73.33</td><td>92.87</td><td>0.013</td><td>38.07</td></tr>
+                      <tr><td>MultiLoRA</td><td>100%</td><td>87.23</td><td>96.67</td><td>0.013</td><td>31.01</td></tr>
+                      <tr><td>MTSAM</td><td>100%</td><td>87.45</td><td>96.80</td><td>0.011</td><td>33.01</td></tr>
+                      <tr><td>TaskPrompter</td><td>100%</td><td>83.53</td><td>95.92</td><td><strong>0.010</strong></td><td>29.13</td></tr>
+                      <tr class="group-sep"><td>DINOv2</td><td>100% (2975)</td><td>87.07</td><td>96.80</td><td>0.016</td><td>37.86</td></tr>
+                      <tr class="is-ours"><td>SAGE (Ours)</td><td>100% (2975)</td><td><strong>88.93</strong></td><td><strong>97.23</strong></td><td><strong>0.010</strong></td><td><strong>14.06</strong></td></tr>
+                      <tr class="group-sep"><td>DINOv2 + Hypersim</td><td>10% (298)</td><td>85.27</td><td>96.34</td><td>0.019</td><td>60.22</td></tr>
+                      <tr class="is-ours"><td>SAGE (Ours)</td><td>10% (298)</td><td><strong>87.68</strong></td><td><strong>96.82</strong></td><td><strong>0.013</strong></td><td><strong>18.42</strong></td></tr>
+                      <tr class="group-sep"><td>DINOv2</td><td>3% (89)</td><td>83.67</td><td>95.77</td><td>0.018</td><td>57.98</td></tr>
+                      <tr class="is-ours"><td>SAGE (Ours)</td><td>3% (89)</td><td><strong>86.51</strong></td><td><strong>96.43</strong></td><td><strong>0.015</strong></td><td><strong>31.37</strong></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- DIODE -->
+              <div class="tab-panel" data-tab-panel="diode">
+                <p class="table-takeaway">
+                  <strong>DIODE Laser-Scanned Geometry:</strong> Down to <strong>0.3% labels (26 indoor / 51 outdoor frames)</strong>, SAGE preserves tight surface normals and slashes relative depth error across both domains.
+                </p>
+                <div class="table-scroll">
+                  <table class="bench">
+                    <thead>
+                      <tr><th>Split</th><th>Method</th><th>Data</th><th>Depth Abs&darr;</th><th>Depth Rel&darr;</th><th>N.Mean&darr;</th><th>N.Med&darr;</th><th>11.25&deg;&uarr;</th><th>22.5&deg;&uarr;</th><th>30&deg;&uarr;</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>Indoor</td><td>DINOv2 + Hypersim</td><td>100% (8574)</td><td>0.715</td><td>0.268</td><td>16.04</td><td>12.05</td><td>46.18</td><td>81.28</td><td>88.93</td></tr>
+                      <tr class="is-ours"><td>Indoor</td><td>SAGE (Ours)</td><td>100% (8574)</td><td>0.718</td><td><strong>0.172</strong></td><td><strong>14.32</strong></td><td><strong>8.89</strong></td><td><strong>47.56</strong></td><td><strong>86.65</strong></td><td><strong>92.73</strong></td></tr>
+                      <tr><td>Indoor</td><td>DINOv2 + Hypersim</td><td>0.3% (26)</td><td>1.041</td><td>0.365</td><td>19.66</td><td>15.00</td><td>37.03</td><td>70.64</td><td>82.88</td></tr>
+                      <tr class="is-ours"><td>Indoor</td><td>SAGE (Ours)</td><td>0.3% (26)</td><td><strong>0.947</strong></td><td><strong>0.216</strong></td><td><strong>15.14</strong></td><td><strong>9.15</strong></td><td><strong>46.64</strong></td><td><strong>85.80</strong></td><td><strong>91.51</strong></td></tr>
+                      <tr class="group-sep"><td>Outdoor</td><td>DINOv2 + Hypersim</td><td>100% (16884)</td><td>3.024</td><td>0.219</td><td>17.92</td><td><strong>11.68</strong></td><td><strong>48.56</strong></td><td>74.06</td><td>81.98</td></tr>
+                      <tr class="is-ours"><td>Outdoor</td><td>SAGE (Ours)</td><td>10% (1688)</td><td><strong>2.502</strong></td><td><strong>0.146</strong></td><td><strong>15.96</strong></td><td>13.98</td><td>47.01</td><td><strong>79.52</strong></td><td>86.61</td></tr>
+                      <tr><td>Outdoor</td><td>DINOv2 + Hypersim</td><td>0.3% (51)</td><td>4.101</td><td>0.263</td><td>21.16</td><td>15.48</td><td>38.82</td><td>65.32</td><td>76.79</td></tr>
+                      <tr class="is-ours"><td>Outdoor</td><td>SAGE (Ours)</td><td>0.3% (51)</td><td><strong>3.578</strong></td><td><strong>0.198</strong></td><td><strong>17.30</strong></td><td>15.60</td><td><strong>46.71</strong></td><td><strong>76.46</strong></td><td><strong>84.34</strong></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- VKITTI2 -->
+              <div class="tab-panel" data-tab-panel="vkitti">
+                <p class="table-takeaway">
+                  <strong>Virtual KITTI 2:</strong> SAGE cuts metric depth error in half (<strong>1.024 m vs. 2.171 m</strong>) even at 10% data and transfers cleanly down to 57 frames.
+                </p>
+                <div class="table-scroll">
+                  <table class="bench">
+                    <thead>
+                      <tr><th>Method</th><th>Training Data</th><th>mIoU &uarr;</th><th>P. Acc &uarr;</th><th>Depth Abs Err &darr;</th><th>Depth Rel Err &darr;</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>DINOv2</td><td>100% (19134)</td><td>92.32</td><td>97.92</td><td>2.204</td><td>0.087</td></tr>
+                      <tr><td>DINOv2 + Hypersim</td><td>100% (19134)</td><td>92.78</td><td>98.00</td><td>2.171</td><td>0.086</td></tr>
+                      <tr class="is-ours"><td>SAGE (Ours)</td><td>100% (19134)</td><td><strong>94.08</strong></td><td><strong>98.11</strong></td><td><strong>1.024</strong></td><td><strong>0.037</strong></td></tr>
+                      <tr class="group-sep"><td>DINOv2 + Hypersim</td><td>10% (1913)</td><td>92.64</td><td>98.00</td><td>2.178</td><td>0.087</td></tr>
+                      <tr class="is-ours"><td>SAGE (Ours)</td><td>10% (1913)</td><td><strong>93.98</strong></td><td><strong>98.10</strong></td><td><strong>1.047</strong></td><td><strong>0.039</strong></td></tr>
+                      <tr class="group-sep"><td>DINOv2 + Hypersim</td><td>0.3% (57)</td><td><strong>80.44</strong></td><td>96.25</td><td>3.187</td><td>0.126</td></tr>
+                      <tr class="is-ours"><td>SAGE (Ours)</td><td>0.3% (57)</td><td>80.24</td><td><strong>96.42</strong></td><td><strong>1.878</strong></td><td><strong>0.073</strong></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- KITTI -->
+              <div class="tab-panel" data-tab-panel="kitti">
+                <p class="table-takeaway">
+                  <strong>KITTI Official Evaluation Server:</strong> Real-world outdoor driving generalization from 200 frames down to just 20 frames.
+                </p>
+                <div class="table-scroll">
+                  <table class="bench">
+                    <thead>
+                      <tr><th>Method</th><th>Training Data</th><th>IoU cls &uarr;</th><th>IoU cat &uarr;</th><th>SiLog &darr;</th><th>sqErrRel &darr;</th><th>absErrRel &darr;</th><th>iRMSE &darr;</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr class="is-ours"><td>SAGE (Ours)</td><td>100% (200 frames)</td><td><strong>59.49</strong></td><td><strong>78.83</strong></td><td><strong>12.74</strong></td><td><strong>2.47</strong></td><td><strong>11.84</strong></td><td><strong>15.19</strong></td></tr>
+                      <tr><td>SAGE (Ours)</td><td>10% (20 frames)</td><td>43.77</td><td>72.47</td><td>15.29</td><td>4.72</td><td>15.69</td><td>19.58</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <!-- Deployment / Speed & VRAM -->
+              <div class="tab-panel" data-tab-panel="deploy">
+                <p class="table-takeaway">
+                  <strong>Real-Time Deployment (BS=1, FP16, 3 Tasks):</strong> <strong>35.0 FPS</strong> on RTX&nbsp;3090 (24.4 FPS on L40S) in 1.85 GB VRAM &mdash; 14&times; faster than MTSAM and 3.1&times; faster than SwinMTL.
+                </p>
+                <div class="table-scroll">
+                  <table class="bench">
+                    <thead>
+                      <tr>
+                        <th rowspan="2">Method</th>
+                        <th rowspan="2">Resolution</th>
+                        <th rowspan="2">Params (M)</th>
+                        <th colspan="2" class="th-group col-group-start">Latency (ms) &darr;</th>
+                        <th colspan="2" class="th-group col-group-start">FPS &uarr;</th>
+                        <th rowspan="2" class="col-group-start">Memory &darr;</th>
+                      </tr>
+                      <tr>
+                        <th class="th-sub col-group-start">L40S</th>
+                        <th class="th-sub">RTX 3090</th>
+                        <th class="th-sub col-group-start">L40S</th>
+                        <th class="th-sub">RTX 3090</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>SwinMTL</td>
+                        <td>480&times;640</td>
+                        <td>203.3</td>
+                        <td class="col-group-start">67.87</td>
+                        <td>89.08</td>
+                        <td class="col-group-start">14.73</td>
+                        <td>11.22</td>
+                        <td class="col-group-start"><strong>1.62 GB</strong></td>
+                      </tr>
+                      <tr>
+                        <td>MTSAM</td>
+                        <td>480&times;640</td>
+                        <td>320.5</td>
+                        <td class="col-group-start">852.80</td>
+                        <td>409.73</td>
+                        <td class="col-group-start">1.17</td>
+                        <td>2.44</td>
+                        <td class="col-group-start">6.55 GB</td>
+                      </tr>
+                      <tr class="is-ours">
+                        <td>SAGE (ViT-L)</td>
+                        <td>480&times;640</td>
+                        <td>312.1</td>
+                        <td class="col-group-start"><strong>41.06</strong></td>
+                        <td><strong>28.54</strong></td>
+                        <td class="col-group-start"><strong>24.36</strong></td>
+                        <td><strong>35.02</strong></td>
+                        <td class="col-group-start">1.85 GB</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </article>
+
+            <figure class="panel svg-figure-box" data-accent="mocha" data-spotlight>
+              <p class="fig-headline">
+                <strong>Why each component matters:</strong> Hypersim pre-training contributes +17.6 mIoU over scratch, and rank-32 LoRA (48.3M params) regularizes 24-shot transfer to beat full 340M fine-tuning across all three tasks.
+              </p>
+              <img
+                class="fig-light"
+                src="assets/figures/sage_ablations.light.svg?v=20261205c"
+                alt="Component ablation and cross-domain generalization charts (light)"
+              />
+              <img
+                class="fig-dark"
+                src="assets/figures/sage_ablations.dark.svg?v=20261205c"
+                alt="Component ablation and cross-domain generalization charts (dark)"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           04 // CODE & CITATION — Python, ROS 2, ONNX & BibTeX
+           =================================================================== -->
+      <section class="shell sec-block reveal" id="quickstart">
+        <div class="sec-grid">
+          <div class="sec-rail">
+            <span class="sec-index-row" data-scramble>04 // CODE &amp; CITATION</span>
+            <h2 class="section-title">Python, ROS 2 &amp; BibTeX</h2>
+            <p class="section-sub">
+              Drop-in Hugging Face weights, 24-frame custom camera adaptation, live ROS&nbsp;2 PointCloud2 node, and FP16 ONNX export.
+            </p>
+
+            <div class="rail-links">
+              <a
+                class="btn-chip hero-link-btn is-arxiv"
+                data-magnetic
+                href="https://arxiv.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="btn-logo" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M4.6 4.1 10.8 11l-6.2 6.9 2.2 2 5.2-5.8 5.2 5.8 2.2-2L13.2 11l6.2-6.9-2.2-2L12 7.9 6.8 2.1z"
+                    fill="currentColor"
+                    opacity="0.34"
+                  />
+                  <path d="M6.8 2.1 19.4 17.9l-2.2 2L4.6 4.1z" fill="#b31b1b" />
+                  <path d="M17.2 2.1 4.6 17.9l2.2 2L19.4 4.1z" fill="currentColor" />
+                </svg>
+                <span>arXiv</span>
+                <span class="arrow-diag" aria-hidden="true">&#8599;</span>
+              </a>
+
+              <a
+                class="btn-chip hero-link-btn is-github"
+                data-magnetic
+                href="https://github.com/ardaerendogru/SAGE"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="btn-logo" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.72-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.31.1-2.73 0 0 .84-.28 2.75 1.05A9.35 9.35 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.42.2 2.47.1 2.73.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.06 10.06 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"
+                  />
+                </svg>
+                <span>Code</span>
+                <span class="arrow-diag" aria-hidden="true">&#8599;</span>
+              </a>
+
+              <a
+                class="btn-chip hero-link-btn is-hf"
+                data-magnetic
+                href="https://huggingface.co/aedlearndl/sage-vitl-hypersim"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="btn-logo" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="11.5" r="8.2" fill="#f5b82e" />
+                  <circle cx="9.2" cy="10.2" r="1.25" fill="#1b1c1a" />
+                  <circle cx="14.8" cy="10.2" r="1.25" fill="#1b1c1a" />
+                  <path
+                    d="M8.6 13.6c.9 1.4 2.1 2.1 3.4 2.1s2.5-.7 3.4-2.1"
+                    fill="none"
+                    stroke="#1b1c1a"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                  />
+                  <path
+                    d="M5.2 14.4c-1 .4-1.5 1.5-1.1 2.6.4 1.1 1.6 1.7 2.8 1.4l1.3-.3M18.8 14.4c1 .4 1.5 1.5 1.1 2.6-.4 1.1-1.6 1.7-2.8 1.4l-1.3-.3"
+                    fill="none"
+                    stroke="#f5b82e"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                <span>Hugging Face</span>
+                <span class="arrow-diag" aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="sec-body">
+            <article class="panel card-pad is-active-card" data-accent="moss" data-spotlight data-tab-group="code">
+              <div class="tool-top">
+                <span class="card-tag" style="margin: 0">QUICKSTART &middot; APACHE-2.0</span>
+                <div class="cli-tabs" role="tablist" aria-label="Code examples">
+                  <button class="pca-btn is-active" type="button" data-tab-btn="py" aria-selected="true">Python API</button>
+                  <button class="pca-btn" type="button" data-tab-btn="adapt" aria-selected="false">24-Frame Adapt</button>
+                  <button class="pca-btn" type="button" data-tab-btn="ros2" aria-selected="false">ROS 2 Node</button>
+                  <button class="pca-btn" type="button" data-tab-btn="onnx" aria-selected="false">FP16 ONNX</button>
+                </div>
+              </div>
+
+              <div class="tab-panel is-active cli-slab" data-tab-panel="py">
+                <button class="cli-copy-btn" type="button" data-copy-target="codePy">Copy</button>
+                <pre id="codePy"><code>from sage import SAGE
+
+model = SAGE.from_pretrained("aedlearndl/sage-vitl-hypersim")
+out = model.predict("photo.jpg", classes=["chair", "table", "floor", "wall", "sofa"])
+# out["segmentation"] -&gt; (H, W) uint16 open-vocabulary class IDs
+# out["depth"]        -&gt; (H, W) float32 metric depth (metres)
+# out["normals"]      -&gt; (3, H, W) float32 camera-space unit normals</code></pre>
+              </div>
+
+              <div class="tab-panel cli-slab" data-tab-panel="adapt">
+                <button class="cli-copy-btn" type="button" data-copy-target="codeAdapt">Copy</button>
+                <pre id="codeAdapt"><code># Adapt to a new robot camera/domain using ~24 RGB-D(+mask) frames
+# Folder layout: my_robot_data/{rgb/, depth/, optional masks/, optional normals/}
+python scripts/adapt.py \
+    --data my_robot_data \
+    --out my_robot_sage.ckpt \
+    --classes "floor,wall,table,chair,obstacle"</code></pre>
+              </div>
+
+              <div class="tab-panel cli-slab" data-tab-panel="ros2">
+                <button class="cli-copy-btn" type="button" data-copy-target="codeRos2">Copy</button>
+                <pre id="codeRos2"><code># Launch ROS 2 node publishing /sage/{segmentation,depth,normals,pointcloud}
+ros2 launch sage_ros2 sage.launch.py \
+    ckpt:=aedlearndl/sage-vitl-hypersim \
+    classes:="['floor','wall','chair','table','obstacle','person']"
+
+# Swap open-vocabulary prompts live without restarting:
+ros2 param set /sage_node classes "['walkable floor','doorway','box','person']"</code></pre>
+              </div>
+
+              <div class="tab-panel cli-slab" data-tab-panel="onnx">
+                <button class="cli-copy-btn" type="button" data-copy-target="codeOnnx">Copy</button>
+                <pre id="codeOnnx"><code># Fold LoRA weights &amp; bake CLIP embeddings into a single FP16 ONNX graph
+python scripts/export_onnx.py \
+    --ckpt aedlearndl/sage-vitl-hypersim \
+    --out sage_nyu_fp16.onnx \
+    --img-size 480 640 \
+    --classes "chair,table,floor,wall,ceiling,window" \
+    --half</code></pre>
+              </div>
+            </article>
+
+            <div class="hello-panel" id="bibtex" data-spotlight>
+              <div class="bib-head">
+                <div>
+                  <span class="card-tag mocha" style="margin-bottom: 3px">CITATION &middot; IEEE RA-L 2026</span>
+                  <h3>Cite SAGE</h3>
+                </div>
+                <button class="btn-chip solid" type="button" data-magnetic data-copy-target="bibCode">
+                  <span>Copy BibTeX</span>
+                </button>
+              </div>
+
+              <div class="cli-slab bib-slab">
+                <pre id="bibCode"><code>@article{dogru2026sage,
+  title   = {SAGE: A Few-Shot Adaptive Model for Semantic-Geometric Scene Understanding},
+  author  = {Dogru, Arda Eren and Rosi, Gabriele and Cermelli, Fabio and Masone, Carlo},
+  journal = {IEEE Robotics and Automation Letters},
+  year    = {2026},
+  url     = {https://ardaerendogru.github.io/SAGE/}
+}</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="shell site-footer">
+      <div class="footer-inner">
+        <span>&copy; 2026 SAGE &middot; Politecnico di Torino &amp; Focoos AI &middot; Apache-2.0 / CC BY-SA 3.0</span>
+        <div class="footer-mono">
+          <a href="mailto:arda.dogru@focoos.ai">arda.dogru@focoos.ai &#8599;</a>
+          <a href="mailto:gabriele.rosi@polito.it">gabriele.rosi@polito.it &#8599;</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="js/app.js?v=20261205i"></script>
   </body>
 </html>
