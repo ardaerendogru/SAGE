@@ -4,22 +4,22 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f6f3ec" />
-    <title>SAGE — Few-Shot Adaptive Semantic-Geometric Scene Understanding | IEEE RA-L 2026</title>
+    <title>SAGE: Few-Shot Adaptive Semantic-Geometric Scene Understanding | IEEE RA-L 2026</title>
     <meta
       name="description"
       content="SAGE: Joint open-vocabulary semantic segmentation, metric depth, and surface normals from a single ViT forward pass, adapting from as few as 24 annotated images via LoRA. Accepted to IEEE RA-L 2026."
     />
     <meta property="og:site_name" content="SAGE · IEEE RA-L 2026" />
-    <meta property="og:title" content="SAGE — Few-Shot Adaptive Semantic-Geometric Scene Understanding" />
+    <meta property="og:title" content="SAGE: Few-Shot Adaptive Semantic-Geometric Scene Understanding" />
     <meta
       property="og:description"
-      content="Open-vocabulary semantic segmentation, metric depth, and surface normals in one ViT forward pass — adapting with 24 annotated frames via LoRA."
+      content="Open-vocabulary semantic segmentation, metric depth, and surface normals in one ViT forward pass, adapting with 24 annotated frames via LoRA."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ardaerendogru.github.io/SAGE/" />
     <meta property="og:image" content="https://ardaerendogru.github.io/SAGE/assets/figures/sage_banner-light.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="SAGE — Few-Shot Adaptive Semantic-Geometric Scene Understanding" />
+    <meta name="twitter:title" content="SAGE: Few-Shot Adaptive Semantic-Geometric Scene Understanding" />
     <meta name="twitter:image" content="https://ardaerendogru.github.io/SAGE/assets/figures/sage_banner-light.png" />
     <link rel="canonical" href="https://ardaerendogru.github.io/SAGE/" />
     <link
@@ -228,7 +228,7 @@
 
             <div class="hero-prose hero-stagger d3">
               <p>
-                One shared Vision Transformer replaces three separate task backbones to jointly predict <strong>open-vocabulary CLIP segmentation</strong>, <strong>metric depth</strong>, and <strong>unit surface normals</strong> in a single forward pass—adapting to new cameras from as few as <strong>24 annotated frames</strong> via rank-32 LoRA.
+                One shared Vision Transformer replaces three separate task backbones to jointly predict <strong>open-vocabulary CLIP segmentation</strong>, <strong>metric depth</strong>, and <strong>unit surface normals</strong> in a single forward pass, adapting to new cameras from as few as <strong>24 annotated frames</strong> via rank-32 LoRA.
               </p>
             </div>
           </div>
@@ -286,7 +286,7 @@
             <span class="sec-index-row" data-scramble>01 // METHOD</span>
             <h2 class="section-title">Encoder-only query fusion</h2>
             <p class="section-sub">
-              Shared queries fuse semantic and geometric cues directly inside DINOv2 ViT-L self-attention—no separate pixel decoders required.
+              Shared queries fuse semantic and geometric cues directly inside DINOv2 ViT-L self-attention without separate pixel decoders.
             </p>
           </div>
 
@@ -304,7 +304,7 @@
 
             <figure class="panel svg-figure-box is-active-card" data-accent="moss" data-spotlight>
               <p class="fig-headline">
-                <strong>200 shared queries replace three heavy decoders</strong>—attending across ViT patch tokens to decode CLIP masks, metric depth, and surface normals from one backbone.
+                <strong>200 shared queries replace three heavy decoders,</strong> attending across ViT patch tokens to decode CLIP masks, metric depth, and surface normals from one backbone.
               </p>
               <img
                 class="fig-light"
@@ -477,7 +477,7 @@
               <!-- NYUv2 -->
               <div class="tab-panel is-active" data-tab-panel="nyu">
                 <p class="table-takeaway">
-                  <strong>NYU Depth v2 (5-seed):</strong> SAGE reaches <strong>77.23 mIoU / 0.179 m AbsErr</strong> at 100% and <strong>66.53 mIoU</strong> with just 24 frames—outperforming full-data SwinMTL and MTSAM.
+                  <strong>NYU Depth v2 (5-seed):</strong> SAGE reaches <strong>77.23 mIoU / 0.179 m AbsErr</strong> at 100% and <strong>66.53 mIoU</strong> with just 24 frames, outperforming full-data SwinMTL and MTSAM.
                 </p>
                 <div class="table-scroll">
                   <table class="bench">
@@ -600,7 +600,7 @@
               <!-- Deployment / Speed & VRAM -->
               <div class="tab-panel" data-tab-panel="deploy">
                 <p class="table-takeaway">
-                  <strong>Real-Time Deployment (BS=1, FP16, 3 Tasks):</strong> <strong>35.0 FPS</strong> on RTX&nbsp;3090 (24.4 FPS on L40S) in 1.85 GB VRAM &mdash; 14&times; faster than MTSAM and 3.1&times; faster than SwinMTL.
+                  <strong>Real-Time Deployment (BS=1, FP16, 3 Tasks):</strong> <strong>35.0 FPS</strong> on RTX&nbsp;3090 (24.4 FPS on L40S) in 1.85 GB VRAM (14&times; faster than MTSAM and 3.1&times; faster than SwinMTL).
                 </p>
                 <div class="table-scroll">
                   <table class="bench">
