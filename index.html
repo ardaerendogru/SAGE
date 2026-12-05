@@ -7,13 +7,13 @@
     <title>SAGE: Few-Shot Adaptive Semantic-Geometric Scene Understanding | IEEE RA-L 2026</title>
     <meta
       name="description"
-      content="SAGE: Joint open-vocabulary semantic segmentation, metric depth, and surface normals from a single ViT forward pass, adapting from as few as 24 annotated images via LoRA. Accepted to IEEE RA-L 2026."
+      content="SAGE: Joint semantic segmentation, metric depth, and surface normals from a single ViT forward pass, adapting from as few as 24 annotated images via LoRA. Accepted to IEEE RA-L 2026."
     />
     <meta property="og:site_name" content="SAGE · IEEE RA-L 2026" />
     <meta property="og:title" content="SAGE: Few-Shot Adaptive Semantic-Geometric Scene Understanding" />
     <meta
       property="og:description"
-      content="Open-vocabulary semantic segmentation, metric depth, and surface normals in one ViT forward pass, adapting with 24 annotated frames via LoRA."
+      content="Semantic segmentation, metric depth, and surface normals in one ViT forward pass, adapting with 24 annotated frames via LoRA."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://ardaerendogru.github.io/SAGE/" />
@@ -228,7 +228,7 @@
 
             <div class="hero-prose hero-stagger d3">
               <p>
-                One shared Vision Transformer replaces three separate task backbones to jointly predict <strong>open-vocabulary CLIP segmentation</strong>, <strong>metric depth</strong>, and <strong>unit surface normals</strong> in a single forward pass, adapting to new cameras from as few as <strong>24 annotated frames</strong> via rank-32 LoRA.
+                One shared Vision Transformer replaces three separate task backbones to jointly predict <strong>semantic segmentation</strong>, <strong>metric depth</strong>, and <strong>unit surface normals</strong> in a single forward pass, adapting to new cameras from as few as <strong>24 annotated frames</strong> via rank-32 LoRA.
               </p>
             </div>
           </div>
@@ -259,8 +259,8 @@
               <span class="teaser-label">Input RGB</span>
             </div>
             <div class="teaser-frame">
-              <img src="assets/scenes/nyu_kitchen/seg.webp" alt="SAGE open-vocabulary semantic segmentation" />
-              <span class="teaser-label accent">Open-Vocab Semantics</span>
+              <img src="assets/scenes/nyu_kitchen/seg.webp" alt="SAGE semantic segmentation" />
+              <span class="teaser-label accent">Semantic Segmentation</span>
             </div>
             <div class="teaser-frame">
               <img src="assets/scenes/nyu_kitchen/depth.webp" alt="SAGE metric depth estimation" />
@@ -272,7 +272,7 @@
             </div>
           </div>
           <figcaption class="teaser-caption">
-            <strong>One RGB image, one ViT-L forward pass (28.5 ms on RTX 3090):</strong> SAGE decodes promptable semantics, calibrated metric depth, and sharp planar surface normals simultaneously.
+            <strong>One RGB image, one ViT-L forward pass (28.5 ms on RTX 3090):</strong> SAGE decodes semantic segmentation, calibrated metric depth, and sharp planar surface normals simultaneously.
           </figcaption>
         </figure>
       </section>
@@ -298,7 +298,7 @@
                 Autonomous robots require real-time, multi-task scene understanding from raw sensor data, yet existing models demand large annotated datasets and full retraining whenever the deployment environment changes. We introduce a few-shot multi-task scene understanding setting in which a single model is adapted to a new environment from a handful of annotated images, and propose <strong>SAGE</strong>.
               </p>
               <p>
-                SAGE jointly predicts semantic segmentation, metric depth, and surface normals from a single RGB image through a shared query-based architecture with task-specific decoding heads and open-vocabulary CLIP classification. Pre-trained on Hypersim and parameter-efficiently adapted via rank-32 LoRA, SAGE adapts across NYU Depth v2, Cityscapes, DIODE, KITTI, and VKITTI2 with as few as 24 images.
+                SAGE jointly predicts semantic segmentation, metric depth, and surface normals from a single RGB image through a shared query-based architecture with task-specific decoding heads and contrastive text-aligned classification. Pre-trained on Hypersim and parameter-efficiently adapted via rank-32 LoRA, SAGE adapts across NYU Depth v2, Cityscapes, DIODE, KITTI, and VKITTI2 with as few as 24 images.
               </p>
             </article>
 
@@ -776,7 +776,7 @@
 
 model = SAGE.from_pretrained("aedlearndl/sage-vitl-hypersim")
 out = model.predict("photo.jpg", classes=["chair", "table", "floor", "wall", "sofa"])
-# out["segmentation"] -&gt; (H, W) uint16 open-vocabulary class IDs
+# out["segmentation"] -&gt; (H, W) uint16 semantic class IDs
 # out["depth"]        -&gt; (H, W) float32 metric depth (metres)
 # out["normals"]      -&gt; (3, H, W) float32 camera-space unit normals</code></pre>
               </div>
@@ -798,7 +798,7 @@ ros2 launch sage_ros2 sage.launch.py \
     ckpt:=aedlearndl/sage-vitl-hypersim \
     classes:="['floor','wall','chair','table','obstacle','person']"
 
-# Swap open-vocabulary prompts live without restarting:
+# Update target class names at runtime without restarting:
 ros2 param set /sage_node classes "['walkable floor','doorway','box','person']"</code></pre>
               </div>
 
